@@ -1,0 +1,13 @@
+.quran-button{
+     -fx-background-color: linear-gradient(to bottom, #845a2f, #845a2f);
+    -fx-text-fill: white;
+    -fx-font-size: 24px;
+    -fx-font-weight: bold;
+    -fx-padding: 15 20 15 20;
+    -fx-background-radius: 10;
+    -fx-border-radius: 10;
+    -fx-border-color: #845a2f;
+    -fx-border-width: 2;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.3), 4, 0, 0, 2);
+    -fx-cursor: hand;
+}

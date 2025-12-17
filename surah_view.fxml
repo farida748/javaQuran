@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.text.TextFlow?>
+
+<BorderPane xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="QuranSurahController" style="-fx-background-color: #f5f0e6;">
+
+    <!-- شريط الأدوات العلوي -->
+    <top>
+        <HBox spacing="10" style="-fx-padding: 10; -fx-background-color: #845a2f;" alignment="CENTER_LEFT">
+            <Button text="⬅ رجوع" fx:id="backButton" />
+            <Button text="▶ تشغيل" fx:id="playButton" />
+        </HBox>
+    </top>
+
+    <!-- ScrollPane لعرض الآيات -->
+    <center>
+        <ScrollPane fitToWidth="true"
+            fitToHeight="true"
+            pannable="true"
+            style="-fx-background: transparent;">
+            <content>
+            
+                <TextFlow fx:id="textFlow"
+          textAlignment="CENTER"
+          style="
+          -fx-padding: 40;
+          -fx-line-spacing: 18;
+          -fx-background-color: #fffdf7;
+          -fx-border-color: #d6c4a2;
+          -fx-border-radius: 10;
+          -fx-background-radius: 10;
+          " />
+            </content>
+        </ScrollPane>
+    </center>
+
+</BorderPane>
